@@ -1,0 +1,123 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ClassDiagram MajorVersion="1" MinorVersion="1">
+  <Class Name="TAccountMgr" Collapsed="true">
+    <Position X="3" Y="1.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAEAAAAAAAAAAAAAAAAAgAAAEAAAAAA=</HashCode>
+      <FileName>TAccountMgr.h</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="TBasisIOCP" Collapsed="true">
+    <Position X="5.25" Y="1.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AIAAAIAAAAAAAAAAAAAAAAAAAAAAAAAAAAACAFEACEI=</HashCode>
+      <FileName>TBasisIOCP.h</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="TException" Collapsed="true">
+    <Position X="1.75" Y="6.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAEAAAAAAAAAAAAAABABAAAAAAAAAAAAAAABCAAAA=</HashCode>
+      <FileName>TException.h</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="TSocketErrorException" Collapsed="true">
+    <Position X="2.75" Y="7.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>TException.h</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="TInvalidPacketException" Collapsed="true">
+    <Position X="10" Y="4.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>TException.h</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="TSessionAbortException" Collapsed="true">
+    <Position X="0.5" Y="7.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>CAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACAA=</HashCode>
+      <FileName>TException.h</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="TFieldProxy" Collapsed="true">
+    <Position X="5.5" Y="6.25" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAiAAARAAAAAAAAAAAAABAAAEAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>TFieldProxy.h</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="TList" Collapsed="true">
+    <Position X="1" Y="4.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AEAAAAAAAAAAIEQAAoAAEBAgABAAAAAFCAAAAAAAABA=</HashCode>
+      <FileName>TList.h</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="TPacket" Collapsed="true">
+    <Position X="3.25" Y="4.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AkAIIQEAACAAAAEIAAAIASAAAAAAAoABAgAAAACAIlA=</HashCode>
+      <FileName>TPacket.h</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="TServerObj" Collapsed="true">
+    <Position X="6.5" Y="3.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAEAAAAAAAAAAgAAAAAEAAAAAAAAACAAAAAAAAAA=</HashCode>
+      <FileName>TServerObj.h</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="TSingleton&lt;T&gt;" Collapsed="true">
+    <Position X="5.25" Y="0.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>TServerStd.h</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="TSession" Collapsed="true">
+    <Position X="6.5" Y="4.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>QEABAAAAKARAAAABAAAAAkAgAAAQAAAgEgAAEAAIAAA=</HashCode>
+      <FileName>TSession.h</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="TSessionMgr" Collapsed="true">
+    <Position X="9.75" Y="1.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>ABAAAAAAAAAAAAAAAAAAAgAAAAGAAAAAAAAAAIAAAAA=</HashCode>
+      <FileName>TSessionMgr.h</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="TSocket" Collapsed="true">
+    <Position X="12.25" Y="4.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>BAAAAAAAEAAAAAAAAQAAgEAAAAAAAAAAAIACABAAgAI=</HashCode>
+      <FileName>TSocket.h</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="TString" Collapsed="true">
+    <Position X="0.75" Y="1.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAIAAAAAAAAAAAAAgAAAAAAAAAAIAAAAAAAAAAAIAA=</HashCode>
+      <FileName>TString.h</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="TThreadMgr" Collapsed="true">
+    <Position X="7.5" Y="1.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAYAAAAAAAAAgAAAEAAAAAAAAAAAAAAAAAAAAABAA=</HashCode>
+      <FileName>TThreadMgr.h</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="TUser" Collapsed="true">
+    <Position X="7.75" Y="6.25" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAgAAAAAEAACIAAAAAAAAACAAAAAAAAABAAAAEAA=</HashCode>
+      <FileName>TUser.h</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Font Name="맑은 고딕" Size="9" />
+</ClassDiagram>

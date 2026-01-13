@@ -1,0 +1,431 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ClassDiagram MajorVersion="1" MinorVersion="1">
+  <Class Name="TAcceptor" Collapsed="true">
+    <Position X="0.5" Y="3.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>CAAAAAQAAAAAAAAAAAAQAAABAAAAAAIAAAACABAAAAI=</HashCode>
+      <FileName>TAcceptor.h</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="TAccountMgr" Collapsed="true">
+    <Position X="12.25" Y="0.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAgAAAEAAAAQA=</HashCode>
+      <FileName>TAccountMgr.h</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="TAdo" Collapsed="true">
+    <Position X="14.25" Y="2.25" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>IAAAAABAAAAAIAQAAAAAAABAAQAAIAIAAAACAzAIAAA=</HashCode>
+      <FileName>TAdo.h</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="TAdoTable" Collapsed="true">
+    <Position X="13.75" Y="4.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>EAYAAABAAEJAAABAAAAAAAAAAQAAAQIAIAAIAQAAAAA=</HashCode>
+      <FileName>TAdoTable.h</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="TBaseObj" Collapsed="true">
+    <Position X="4.75" Y="4.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAABAAAAAAAAAAAAICEAAAAAAAQAAAAAAAA=</HashCode>
+      <FileName>TBaseObj.h</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="TBasisIOCP" Collapsed="true">
+    <Position X="9.75" Y="2" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AIAAAIAAAAAAAAAAAAAAAAAAAAAAAAAAAAACAFEACEI=</HashCode>
+      <FileName>TBasisIOCP.h</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="TBasisSmartHandle&lt;HandleType, ReleaseAlgorithm, NULL_VALUE&gt;" Collapsed="true">
+    <Position X="7" Y="5.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAEAAAAAAAAAAAAAgAAUAAAABAAEAAAAAEAEAAAAA=</HashCode>
+      <FileName>TBasisSmartHandle.h</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="TException" Collapsed="true">
+    <Position X="1.75" Y="5.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAEAAAAAAAAAAAAAAAABAAAAAAgAAAAAABABAAAAA=</HashCode>
+      <FileName>TException.h</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="TSessionAbortException" Collapsed="true">
+    <Position X="0.5" Y="7" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>CAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACAA=</HashCode>
+      <FileName>TException.h</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="TFieldProxy" Collapsed="true">
+    <Position X="7" Y="3.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAiAAARAAAAAAAAAAAAABAAAEAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>TFieldProxy.h</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="TGameRoom" Collapsed="true">
+    <Position X="10.5" Y="0.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>IAAAAAAAAAAAAAAQAAAAAAAgAAFEAAAAAAAAAQAAAAA=</HashCode>
+      <FileName>TGameRoom.h</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="TList" Collapsed="true">
+    <Position X="7.25" Y="2.25" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAQAAAABAAoEAAAgAAEAAAAAEIAAAEAAAAABBgABA=</HashCode>
+      <FileName>TList.h</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="TPacket" Collapsed="true">
+    <Position X="8.75" Y="3.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAIIAAAIAgBEAAAAgAIgQQBAAE2AAAAAgAAAABACRA=</HashCode>
+      <FileName>TPacket.h</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="TQueue" Collapsed="true">
+    <Position X="6.5" Y="0.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAIAAAAAAgAAAAAAAAAAAAACAAAAAAAAGAAAACAA=</HashCode>
+      <FileName>TQueue.h</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="TRoom" Collapsed="true">
+    <Position X="8.75" Y="0.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAEAAQBCEAIAEBAAAQAAQAAEEAAAgAAAAAAEAQAA=</HashCode>
+      <FileName>TRoom.h</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="TRTTypeObject" Collapsed="true">
+    <Position X="1" Y="1.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAFAAAAAAAAAAgAAAEAAAAAAAAAA=</HashCode>
+      <FileName>TRtty.h</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="TRtty" Collapsed="true">
+    <Position X="15.5" Y="4.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAgAAAABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>TRtty.h</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="TServerObj" Collapsed="true">
+    <Position X="4.75" Y="2" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAEAAAAAAAAAAgAAAAAEAAAAAAAAACAAAAAAAAAA=</HashCode>
+      <FileName>TServerObj.h</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="TSingleton&lt;T&gt;" Collapsed="true">
+    <Position X="12" Y="2.25" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>TServerStd.h</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="DXUTLock" Collapsed="true">
+    <Position X="12" Y="4.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAAAAAAAAAgAAAQAAAAAAAAAAAAA=</HashCode>
+      <FileName>TServerStd.h</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="TSession" Collapsed="true">
+    <Position X="4.75" Y="3.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>CAgJAkBAAAABACABACgAABBAACgAAAAAEAQgkAgAAAA=</HashCode>
+      <FileName>TSession.h</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="TSessionMgr" Collapsed="true">
+    <Position X="16" Y="2.25" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>ABAAAAAAAAAAAAAAAAAAAgAAAAGAAMAAAAAAAIAAAAA=</HashCode>
+      <FileName>TSessionMgr.h</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="TSocket" Collapsed="true">
+    <Position X="10.5" Y="3.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>BAAAAAAAEAAAAAAAAQAAgEAAAAAAAAAAAIACABAAgAI=</HashCode>
+      <FileName>TSocket.h</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="TStaticString" Collapsed="true">
+    <Position X="14.25" Y="0.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAIAAAAAAAEAAAAAAAAAEAAAAAAIAAAAAAAAAAAAAA=</HashCode>
+      <FileName>TString.h</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="TString" Collapsed="true">
+    <Position X="12.25" Y="3.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>CAAAACEAABAAAAAAAkAECQBCAAAMQAwGIAAAAIAE4AA=</HashCode>
+      <FileName>TString.h</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="TSynchronize" Collapsed="true">
+    <Position X="17.25" Y="4.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAQQACAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>TSynchronize.h</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="TThread" Collapsed="true">
+    <Position X="2.75" Y="3.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AIAAAQAACAAAAAAAAAAAAAAAIAAAASAAAAAAAACAAAI=</HashCode>
+      <FileName>TThread.h</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="TThreadMgr" Collapsed="true">
+    <Position X="16" Y="0.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAYAAAAAAAAAgAAAAAAAAAAAAAAEAAAAAAAAAABAA=</HashCode>
+      <FileName>TThreadMgr.h</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="TUser" Collapsed="true">
+    <Position X="4.75" Y="5.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>BAAAAgAAACAFAACIMQAAAAAYACAAAgAAEAQFQECAMAA=</HashCode>
+      <FileName>TUser.h</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="TWorkThread" Collapsed="true">
+    <Position X="2.75" Y="4.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAgAAAAAAAAAAAAAACAIAAAACABAAAAI=</HashCode>
+      <FileName>TWorkThread.h</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="TSocketErrorException" Collapsed="true">
+    <Position X="2.75" Y="7" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>TException.h</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="TInvalidPacketException" Collapsed="true">
+    <Position X="2.5" Y="0.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>TException.h</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Struct Name="TCloseHandle&lt;T&gt;" Collapsed="true">
+    <Position X="12" Y="7" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAACAAAA=</HashCode>
+      <FileName>TBasisSmartHandle.h</FileName>
+    </TypeIdentifier>
+  </Struct>
+  <Struct Name="TCloseRegKey&lt;T&gt;" Collapsed="true">
+    <Position X="17.25" Y="7" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAIAAAACAAAA=</HashCode>
+      <FileName>TBasisSmartHandle.h</FileName>
+    </TypeIdentifier>
+  </Struct>
+  <Struct Name="TCloseLibrary&lt;T&gt;" Collapsed="true">
+    <Position X="13.75" Y="7" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAAAACAAAA=</HashCode>
+      <FileName>TBasisSmartHandle.h</FileName>
+    </TypeIdentifier>
+  </Struct>
+  <Struct Name="TCloseViewOfFile&lt;T&gt;" Collapsed="true">
+    <Position X="12" Y="8" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AACAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACAAAA=</HashCode>
+      <FileName>TBasisSmartHandle.h</FileName>
+    </TypeIdentifier>
+  </Struct>
+  <Struct Name="TClosePointer&lt;T&gt;" Collapsed="true">
+    <Position X="15.5" Y="7" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACAAAA=</HashCode>
+      <FileName>TBasisSmartPtr.h</FileName>
+    </TypeIdentifier>
+  </Struct>
+  <Struct Name="TCloseArrayPointer&lt;T&gt;" Collapsed="true">
+    <Position X="17.25" Y="6" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAAAAAAAAAAAgAAAAAAAAAACAAAA=</HashCode>
+      <FileName>TBasisSmartPtr.h</FileName>
+    </TypeIdentifier>
+  </Struct>
+  <Struct Name="TRTClass" Collapsed="true">
+    <Position X="13.75" Y="8" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAABAAAAAAAAAAAAAAAAAAAAgMAAAAAAAAAAAA=</HashCode>
+      <FileName>TRtty.h</FileName>
+    </TypeIdentifier>
+  </Struct>
+  <Struct Name="OVERLAPPED2" Collapsed="true">
+    <Position X="12" Y="6" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAQ=</HashCode>
+      <FileName>TServerStd.h</FileName>
+    </TypeIdentifier>
+  </Struct>
+  <Struct Name="TAutoPointer&lt;T&gt;" Collapsed="true">
+    <Position X="15.5" Y="6" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>TBasisSmartPtr.h</FileName>
+    </TypeIdentifier>
+  </Struct>
+  <Struct Name="TAutoArrayPointer&lt;T&gt;" Collapsed="true">
+    <Position X="13.75" Y="6" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>TBasisSmartPtr.h</FileName>
+    </TypeIdentifier>
+  </Struct>
+  <Typedef Name="LP_RECORD_SET" Collapsed="true">
+    <Position X="2.25" Y="10.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>TAdoTable.h</FileName>
+    </TypeIdentifier>
+  </Typedef>
+  <Typedef Name="LP_CONNECTION" Collapsed="true">
+    <Position X="0.5" Y="10.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>TAdoTable.h</FileName>
+    </TypeIdentifier>
+  </Typedef>
+  <Typedef Name="TAutoGeneralHandle" Collapsed="true">
+    <Position X="6.75" Y="4.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>TBasisSmartHandle.h</FileName>
+    </TypeIdentifier>
+  </Typedef>
+  <Typedef Name="TAutoRegKey" Collapsed="true">
+    <Position X="8.75" Y="6.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>TBasisSmartHandle.h</FileName>
+    </TypeIdentifier>
+  </Typedef>
+  <Typedef Name="TAutoViewOfFile" Collapsed="true">
+    <Position X="5.25" Y="6.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>TBasisSmartHandle.h</FileName>
+    </TypeIdentifier>
+  </Typedef>
+  <Typedef Name="TAutoLibrary" Collapsed="true">
+    <Position X="8.75" Y="5.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>TBasisSmartHandle.h</FileName>
+    </TypeIdentifier>
+  </Typedef>
+  <Typedef Name="TAutoFile" Collapsed="true">
+    <Position X="7" Y="6.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>TBasisSmartHandle.h</FileName>
+    </TypeIdentifier>
+  </Typedef>
+  <Typedef Name="TCHAR_STRING_VECTOR" Collapsed="true">
+    <Position X="0.5" Y="11.25" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>TServerStd.h</FileName>
+    </TypeIdentifier>
+  </Typedef>
+  <Typedef Name="TCHAR_STRING_LIST" Collapsed="true">
+    <Position X="5.75" Y="10.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>TServerStd.h</FileName>
+    </TypeIdentifier>
+  </Typedef>
+  <Typedef Name="TCHAR_STRING" Collapsed="true">
+    <Position X="4" Y="10.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>TServerStd.h</FileName>
+    </TypeIdentifier>
+  </Typedef>
+  <Typedef Name="DWORD_VECTOR" Collapsed="true">
+    <Position X="2.25" Y="9.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>TServerStd.h</FileName>
+    </TypeIdentifier>
+  </Typedef>
+  <Typedef Name="DWORD_LIST" Collapsed="true">
+    <Position X="0.5" Y="9.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>TServerStd.h</FileName>
+    </TypeIdentifier>
+  </Typedef>
+  <Typedef Name="HANDLE_LIST" Collapsed="true">
+    <Position X="5.75" Y="9.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>TServerStd.h</FileName>
+    </TypeIdentifier>
+  </Typedef>
+  <Typedef Name="HANDLE_ITOR" Collapsed="true">
+    <Position X="4" Y="9.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>TServerStd.h</FileName>
+    </TypeIdentifier>
+  </Typedef>
+  <Enum Name="SCProtocol" Collapsed="true">
+    <Position X="4" Y="8" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>EAEAAAAAAAAAAAAAAEAAAAACCAAAAAACAAAAAAAAAAA=</HashCode>
+      <FileName>TProtocol.h</FileName>
+    </TypeIdentifier>
+  </Enum>
+  <Enum Name="GSProtocolList" Collapsed="true">
+    <Position X="2.25" Y="8" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>ACKABAAAEAAIIAAAAyAAABABIAiAAgQAQIAAUAAAAAA=</HashCode>
+      <FileName>TProtocol.h</FileName>
+    </TypeIdentifier>
+  </Enum>
+  <Enum Name="FSProtocol" Collapsed="true">
+    <Position X="0.5" Y="8" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAABAAAACAAAAAAABAAAAABAAAAAEAAGAAAAAIBAACA=</HashCode>
+      <FileName>TProtocol.h</FileName>
+    </TypeIdentifier>
+  </Enum>
+  <Enum Name="USProtocolList" Collapsed="true">
+    <Position X="5.75" Y="8" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>CQBAAAAAAAAAAEAAEAAAEAAAAAAAAABAAIAQAAAASCA=</HashCode>
+      <FileName>TProtocol.h</FileName>
+    </TypeIdentifier>
+  </Enum>
+  <Enum Name="VerifyResult" Collapsed="true">
+    <Position X="0.5" Y="8.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>ACAAAAgAAAAAAAAAAAAAAAAAAAAAAAAAAAIAAEAAAAA=</HashCode>
+      <FileName>TServerStd.h</FileName>
+    </TypeIdentifier>
+  </Enum>
+  <Font Name="맑은 고딕" Size="9" />
+</ClassDiagram>

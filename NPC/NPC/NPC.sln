@@ -1,0 +1,43 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 18
+VisualStudioVersion = 18.1.11312.151 d18.0
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "NPC", "NPC\NPC.vcxproj", "{C1F7F3BA-B1AF-4D54-85EA-7B5EF0CC66C1}"
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "NPC Client", "NPC Client\NPC Client.vcxproj", "{0B4DDF93-64D1-4A10-AEFE-EA2365806A11}"
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "NPC Server", "NPC Server\NPC Server.vcxproj", "{22F067DB-640E-44BA-A38E-887449DAE155}"
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "TBasisServer", "TBasisServer\TBasisServer.vcxproj", "{93F8B60B-9397-457B-AB82-EE2AF7B1F4BB}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Win32 = Debug|Win32
+		Release|Win32 = Release|Win32
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{C1F7F3BA-B1AF-4D54-85EA-7B5EF0CC66C1}.Debug|Win32.ActiveCfg = Debug|Win32
+		{C1F7F3BA-B1AF-4D54-85EA-7B5EF0CC66C1}.Debug|Win32.Build.0 = Debug|Win32
+		{C1F7F3BA-B1AF-4D54-85EA-7B5EF0CC66C1}.Release|Win32.ActiveCfg = Release|Win32
+		{C1F7F3BA-B1AF-4D54-85EA-7B5EF0CC66C1}.Release|Win32.Build.0 = Release|Win32
+		{0B4DDF93-64D1-4A10-AEFE-EA2365806A11}.Debug|Win32.ActiveCfg = Debug|Win32
+		{0B4DDF93-64D1-4A10-AEFE-EA2365806A11}.Debug|Win32.Build.0 = Debug|Win32
+		{0B4DDF93-64D1-4A10-AEFE-EA2365806A11}.Release|Win32.ActiveCfg = Release|Win32
+		{0B4DDF93-64D1-4A10-AEFE-EA2365806A11}.Release|Win32.Build.0 = Release|Win32
+		{22F067DB-640E-44BA-A38E-887449DAE155}.Debug|Win32.ActiveCfg = Debug|Win32
+		{22F067DB-640E-44BA-A38E-887449DAE155}.Debug|Win32.Build.0 = Debug|Win32
+		{22F067DB-640E-44BA-A38E-887449DAE155}.Release|Win32.ActiveCfg = Release|Win32
+		{22F067DB-640E-44BA-A38E-887449DAE155}.Release|Win32.Build.0 = Release|Win32
+		{93F8B60B-9397-457B-AB82-EE2AF7B1F4BB}.Debug|Win32.ActiveCfg = Debug|Win32
+		{93F8B60B-9397-457B-AB82-EE2AF7B1F4BB}.Debug|Win32.Build.0 = Debug|Win32
+		{93F8B60B-9397-457B-AB82-EE2AF7B1F4BB}.Release|Win32.ActiveCfg = Release|Win32
+		{93F8B60B-9397-457B-AB82-EE2AF7B1F4BB}.Release|Win32.Build.0 = Release|Win32
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {2027DE0F-CD02-486E-96F3-57592A45A754}
+	EndGlobalSection
+EndGlobal

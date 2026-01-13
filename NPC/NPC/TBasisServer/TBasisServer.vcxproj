@@ -1,0 +1,146 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" ToolsVersion="Current" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup Label="ProjectConfigurations">
+    <ProjectConfiguration Include="Debug|Win32">
+      <Configuration>Debug</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|Win32">
+      <Configuration>Release</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+  </ItemGroup>
+  <PropertyGroup Label="Globals">
+    <VCProjectVersion>18.0</VCProjectVersion>
+    <ProjectGuid>{93F8B60B-9397-457B-AB82-EE2AF7B1F4BB}</ProjectGuid>
+    <RootNamespace>TBasisServer</RootNamespace>
+    <Keyword>Win32Proj</Keyword>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'" Label="Configuration">
+    <ConfigurationType>StaticLibrary</ConfigurationType>
+    <PlatformToolset>v145</PlatformToolset>
+    <CharacterSet>Unicode</CharacterSet>
+    <WholeProgramOptimization>true</WholeProgramOptimization>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'" Label="Configuration">
+    <ConfigurationType>StaticLibrary</ConfigurationType>
+    <PlatformToolset>v145</PlatformToolset>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
+  <ImportGroup Label="ExtensionSettings">
+  </ImportGroup>
+  <ImportGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'" Label="PropertySheets">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'" Label="PropertySheets">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <PropertyGroup Label="UserMacros" />
+  <PropertyGroup>
+    <_ProjectFileVersion>18.0.11312.151</_ProjectFileVersion>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <OutDir>../../Output/TBasisServer\</OutDir>
+    <IntDir>../../Output/TBasisServer\</IntDir>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <OutDir>$(SolutionDir)$(Configuration)\</OutDir>
+    <IntDir>$(Configuration)\</IntDir>
+  </PropertyGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <ClCompile>
+      <Optimization>Disabled</Optimization>
+      <PreprocessorDefinitions>WIN32;_DEBUG;_LIB;_CRT_SECURE_NO_WARNINGS;_CRT_NON_CONFORMING_SWPRINTFS;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <MinimalRebuild>true</MinimalRebuild>
+      <BasicRuntimeChecks>EnableFastChecks</BasicRuntimeChecks>
+      <RuntimeLibrary>MultiThreadedDebugDLL</RuntimeLibrary>
+      <PrecompiledHeader />
+      <WarningLevel>Level3</WarningLevel>
+      <DebugInformationFormat>EditAndContinue</DebugInformationFormat>
+    </ClCompile>
+    <PostBuildEvent>
+      <Command>copy "*.h" "../../include/"
+copy "..\\..\\Output/TBasisServer\\TBasisServer.lib" "..\\..\\Lib\\TBasisServer.lib"
+</Command>
+    </PostBuildEvent>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <ClCompile>
+      <Optimization>MaxSpeed</Optimization>
+      <IntrinsicFunctions>true</IntrinsicFunctions>
+      <PreprocessorDefinitions>WIN32;NDEBUG;_LIB;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <RuntimeLibrary>MultiThreadedDLL</RuntimeLibrary>
+      <FunctionLevelLinking>true</FunctionLevelLinking>
+      <PrecompiledHeader />
+      <WarningLevel>Level3</WarningLevel>
+      <DebugInformationFormat>ProgramDatabase</DebugInformationFormat>
+    </ClCompile>
+  </ItemDefinitionGroup>
+  <ItemGroup>
+    <ClCompile Include="TAcceptor.cpp" />
+    <ClCompile Include="TAccountMgr.cpp" />
+    <ClCompile Include="TAdo.cpp" />
+    <ClCompile Include="TAdoTable.cpp" />
+    <ClCompile Include="TBaseObj.cpp" />
+    <ClCompile Include="TBasisIOCP.cpp" />
+    <ClCompile Include="TException.cpp" />
+    <ClCompile Include="TFieldProxy.cpp" />
+    <ClCompile Include="TGameRoom.cpp" />
+    <ClCompile Include="TList.cpp" />
+    <ClCompile Include="TPacket.cpp" />
+    <ClCompile Include="TQueue.cpp" />
+    <ClCompile Include="TRoom.cpp" />
+    <ClCompile Include="TRtty.cpp" />
+    <ClCompile Include="TServerObj.cpp" />
+    <ClCompile Include="TSession.cpp" />
+    <ClCompile Include="TSessionMgr.cpp" />
+    <ClCompile Include="TSocket.cpp" />
+    <ClCompile Include="TString.cpp" />
+    <ClCompile Include="TSynchronize.cpp" />
+    <ClCompile Include="TThread.cpp" />
+    <ClCompile Include="TThreadMgr.cpp" />
+    <ClCompile Include="TUser.cpp" />
+    <ClCompile Include="TWorkThread.cpp" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="TAcceptor.h" />
+    <ClInclude Include="TAccountMgr.h" />
+    <ClInclude Include="TAdo.h" />
+    <ClInclude Include="TAdoTable.h" />
+    <ClInclude Include="TBaseObj.h" />
+    <ClInclude Include="TBasisIOCP.h" />
+    <ClInclude Include="TBasisSmartHandle.h" />
+    <ClInclude Include="TBasisSmartPtr.h" />
+    <ClInclude Include="TException.h" />
+    <ClInclude Include="TFieldProxy.h" />
+    <ClInclude Include="TGameRoom.h" />
+    <ClInclude Include="TList.h" />
+    <ClInclude Include="TPacket.h" />
+    <ClInclude Include="TProtocol.h" />
+    <ClInclude Include="TQueue.h" />
+    <ClInclude Include="TRoom.h" />
+    <ClInclude Include="TRtty.h" />
+    <ClInclude Include="TServerObj.h" />
+    <ClInclude Include="TServerStd.h" />
+    <ClInclude Include="TSession.h" />
+    <ClInclude Include="TSessionMgr.h" />
+    <ClInclude Include="TSocket.h" />
+    <ClInclude Include="TString.h" />
+    <ClInclude Include="TSynchronize.h" />
+    <ClInclude Include="TThread.h" />
+    <ClInclude Include="TThreadMgr.h" />
+    <ClInclude Include="TUser.h" />
+    <ClInclude Include="TWorkThread.h" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="ClassDiagram11.cd" />
+  </ItemGroup>
+  <ItemGroup>
+    <Text Include="ReadMe.txt" />
+  </ItemGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
+  <ImportGroup Label="ExtensionTargets">
+  </ImportGroup>
+</Project>
